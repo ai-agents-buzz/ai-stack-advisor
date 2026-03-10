@@ -1,0 +1,226 @@
+# =============================================================================
+# Hosting / Deployment Platforms
+# Last verified: 2026-03-10
+# =============================================================================
+
+hosting:
+  - id: vercel-ai
+    name: Vercel AI SDK
+    type: serverless
+    pricing:
+      free_tier: "hobby plan included"
+      pro: "from $20/month"
+      note: "you pay Vercel for hosting + LLM provider separately for tokens"
+    scores:
+      ease_of_deploy: 10
+      scalability: 8
+      cost_at_scale: 6
+      gpu_access: 1
+      enterprise_ready: 7
+      cold_start: 8
+    features:
+      - one-click deployment from git
+      - AI SDK with streaming helpers
+      - edge function support
+      - built-in observability
+      - framework agnostic (Next.js, SvelteKit, etc.)
+    best_for:
+      - web apps with AI features
+      - Next.js / React teams
+      - rapid deployment
+      - frontend-heavy AI products
+    limitations:
+      - no GPU access
+      - serverless timeout limits
+      - expensive at high traffic
+      - not for self-hosted models
+    compatible_models: [gpt-4o, gpt-4o-mini, claude-sonnet, claude-haiku, gemini-pro, gemini-flash, command-r-plus]
+    docs: https://sdk.vercel.ai
+
+  - id: aws-bedrock
+    name: AWS Bedrock
+    type: managed_cloud
+    pricing:
+      free_tier: "limited free trial"
+      pay_as_you_go: "per-token pricing varies by model"
+      note: "token pricing + optional provisioned throughput"
+    scores:
+      ease_of_deploy: 6
+      scalability: 10
+      cost_at_scale: 7
+      gpu_access: 8
+      enterprise_ready: 10
+      cold_start: 6
+    features:
+      - multiple model providers (Anthropic, Meta, Mistral, etc.)
+      - private model customization
+      - guardrails and safety features
+      - knowledge bases for RAG
+      - VPC integration
+    best_for:
+      - enterprise AWS shops
+      - regulated industries (HIPAA, SOC2)
+      - multi-model strategies
+      - teams needing compliance
+    limitations:
+      - AWS complexity
+      - learning curve
+      - some models lag behind latest versions
+    compatible_models: [claude-sonnet, claude-haiku, llama-3-70b, mistral-large, command-r-plus]
+    docs: https://docs.aws.amazon.com/bedrock
+
+  - id: gcp-vertex
+    name: Google Cloud Vertex AI
+    type: managed_cloud
+    pricing:
+      free_tier: "$300 google cloud credits"
+      pay_as_you_go: "per-token pricing varies by model"
+    scores:
+      ease_of_deploy: 6
+      scalability: 10
+      cost_at_scale: 7
+      gpu_access: 9
+      enterprise_ready: 10
+      cold_start: 6
+    features:
+      - native Gemini access
+      - model garden (100+ models)
+      - AutoML integration
+      - grounding with google search
+      - enterprise security
+    best_for:
+      - google cloud teams
+      - Gemini-first strategies
+      - enterprise ML pipelines
+      - teams wanting model variety
+    limitations:
+      - google cloud lock-in
+      - complex pricing
+      - documentation can be confusing
+    compatible_models: [gemini-pro, gemini-flash, claude-sonnet, claude-haiku, llama-3-70b]
+    docs: https://cloud.google.com/vertex-ai/docs
+
+  - id: azure-ai
+    name: Azure AI Studio
+    type: managed_cloud
+    pricing:
+      free_tier: "$200 azure credits"
+      pay_as_you_go: "per-token pricing varies by model"
+    scores:
+      ease_of_deploy: 6
+      scalability: 10
+      cost_at_scale: 7
+      gpu_access: 9
+      enterprise_ready: 10
+      cold_start: 6
+    features:
+      - OpenAI models with enterprise SLAs
+      - responsible AI tools
+      - fine-tuning support
+      - content safety built-in
+      - active directory integration
+    best_for:
+      - microsoft / .NET teams
+      - enterprise needing OpenAI with SLAs
+      - teams requiring content safety
+      - regulated industries
+    limitations:
+      - azure complexity
+      - microsoft ecosystem bias
+      - model availability varies by region
+    compatible_models: [gpt-4o, gpt-4o-mini, llama-3-70b, mistral-large]
+    docs: https://learn.microsoft.com/azure/ai-studio
+
+  - id: replicate
+    name: Replicate
+    type: serverless_gpu
+    pricing:
+      free_tier: "limited free predictions"
+      pay_as_you_go: "per-second GPU billing"
+      note: "cost varies by model and GPU type"
+    scores:
+      ease_of_deploy: 9
+      scalability: 7
+      cost_at_scale: 6
+      gpu_access: 10
+      enterprise_ready: 5
+      cold_start: 4
+    features:
+      - run any open model with one API call
+      - custom model deployment
+      - auto-scaling
+      - simple REST API
+      - community model library
+    best_for:
+      - open source model hosting
+      - quick experimentation
+      - custom/fine-tuned models
+      - developers wanting simplicity
+    limitations:
+      - cold starts on idle models
+      - less enterprise features
+      - cost unpredictable at scale
+    compatible_models: [llama-3-70b, mistral-large, deepseek-v3]
+    docs: https://replicate.com/docs
+
+  - id: together-ai
+    name: Together AI
+    type: serverless_gpu
+    pricing:
+      free_tier: "$5 free credits"
+      pay_as_you_go: "per-token, varies by model"
+    scores:
+      ease_of_deploy: 9
+      scalability: 8
+      cost_at_scale: 8
+      gpu_access: 10
+      enterprise_ready: 6
+      cold_start: 7
+    features:
+      - 100+ open source models
+      - competitive pricing
+      - fine-tuning API
+      - OpenAI-compatible API
+      - fast inference
+    best_for:
+      - open source model inference
+      - cost-conscious teams
+      - fine-tuning workflows
+      - OpenAI API migration
+    limitations:
+      - smaller company
+      - less enterprise support
+      - limited regions
+    compatible_models: [llama-3-70b, mistral-large, deepseek-v3]
+    docs: https://docs.together.ai
+
+  - id: modal
+    name: Modal
+    type: serverless_gpu
+    pricing:
+      free_tier: "$30/month free credits"
+      pay_as_you_go: "per-second GPU billing"
+    scores:
+      ease_of_deploy: 8
+      scalability: 9
+      cost_at_scale: 7
+      gpu_access: 10
+      enterprise_ready: 6
+      cold_start: 6
+    features:
+      - python-native serverless
+      - auto-scaling GPU containers
+      - cron scheduling
+      - web endpoints
+      - volume storage for models
+    best_for:
+      - python developers
+      - custom model serving
+      - batch processing
+      - teams wanting infrastructure-as-code
+    limitations:
+      - python only
+      - newer platform
+      - learning curve for container concepts
+    compatible_models: [llama-3-70b, mistral-large, deepseek-v3]
+    docs: https://modal.com/docs

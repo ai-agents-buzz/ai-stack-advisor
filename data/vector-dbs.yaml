@@ -1,0 +1,220 @@
+# =============================================================================
+# Vector Databases
+# Last verified: 2026-03-10
+# =============================================================================
+
+vector_dbs:
+  - id: pinecone
+    name: Pinecone
+    type: managed
+    license: proprietary
+    pricing:
+      free_tier: "5GB storage, 2M vectors"
+      starter: "$70/month"
+      pro: "usage-based from $0.096/hr"
+    scores:
+      ease_of_setup: 10
+      query_speed: 9
+      scalability: 10
+      cost_at_scale: 5
+      self_host_option: 2
+      community: 8
+    features:
+      - fully managed serverless
+      - hybrid search (dense + sparse)
+      - metadata filtering
+      - namespaces for multi-tenancy
+      - real-time index updates
+    best_for:
+      - teams wanting zero infrastructure management
+      - production RAG at scale
+      - rapid prototyping
+    limitations:
+      - expensive at high volume
+      - vendor lock-in
+      - no self-hosted option
+    docs: https://docs.pinecone.io
+
+  - id: chroma
+    name: Chroma
+    type: embedded_or_hosted
+    license: Apache-2.0
+    pricing:
+      free_tier: "unlimited (self-hosted)"
+      cloud: "coming soon / beta"
+    scores:
+      ease_of_setup: 9
+      query_speed: 7
+      scalability: 5
+      cost_at_scale: 9
+      self_host_option: 10
+      community: 7
+    features:
+      - runs embedded in your app
+      - python and javascript SDKs
+      - simple API (3 functions to learn)
+      - metadata filtering
+      - collection management
+    best_for:
+      - prototyping and local development
+      - small to medium datasets
+      - embedded applications
+      - developers wanting simplicity
+    limitations:
+      - not built for massive scale
+      - limited enterprise features
+      - cloud product still maturing
+    docs: https://docs.trychroma.com
+
+  - id: qdrant
+    name: Qdrant
+    type: self_hosted_or_managed
+    license: Apache-2.0
+    pricing:
+      free_tier: "1GB cluster (cloud) or unlimited self-hosted"
+      cloud: "from $25/month"
+    scores:
+      ease_of_setup: 7
+      query_speed: 9
+      scalability: 9
+      cost_at_scale: 8
+      self_host_option: 10
+      community: 7
+    features:
+      - rust-based high performance
+      - advanced filtering
+      - hybrid search
+      - multi-tenancy built-in
+      - docker deployment
+    best_for:
+      - production workloads
+      - self-hosted requirements
+      - high-performance search
+      - teams wanting open source with cloud option
+    limitations:
+      - more setup than Pinecone
+      - smaller community than alternatives
+    docs: https://qdrant.tech/documentation
+
+  - id: weaviate
+    name: Weaviate
+    type: self_hosted_or_managed
+    license: BSD-3
+    pricing:
+      free_tier: "sandbox cluster (cloud) or unlimited self-hosted"
+      cloud: "from $25/month"
+    scores:
+      ease_of_setup: 7
+      query_speed: 8
+      scalability: 9
+      cost_at_scale: 7
+      self_host_option: 9
+      community: 8
+    features:
+      - built-in vectorization modules
+      - graphql API
+      - hybrid search
+      - multi-modal support
+      - generative search
+    best_for:
+      - multimodal applications
+      - teams wanting built-in embeddings
+      - graphql-friendly stacks
+      - semantic search products
+    limitations:
+      - heavier resource requirements
+      - complexity for simple use cases
+    docs: https://weaviate.io/developers/weaviate
+
+  - id: pgvector
+    name: pgvector (PostgreSQL)
+    type: extension
+    license: PostgreSQL
+    pricing:
+      free_tier: "unlimited (self-hosted postgres)"
+      managed: "included in Supabase, Neon, RDS free tiers"
+    scores:
+      ease_of_setup: 7
+      query_speed: 6
+      scalability: 6
+      cost_at_scale: 10
+      self_host_option: 10
+      community: 9
+    features:
+      - runs inside your existing postgres
+      - SQL-native queries
+      - no new infrastructure needed
+      - HNSW and IVFFlat indexes
+      - exact and approximate search
+    best_for:
+      - teams already using postgres
+      - simpler RAG applications
+      - keeping infrastructure minimal
+      - budget-conscious projects
+    limitations:
+      - slower than purpose-built vector DBs at scale
+      - limited advanced features
+      - tuning required for performance
+    docs: https://github.com/pgvector/pgvector
+
+  - id: milvus
+    name: Milvus
+    type: self_hosted_or_managed
+    license: Apache-2.0
+    pricing:
+      free_tier: "unlimited self-hosted, Zilliz cloud free tier"
+      cloud: "from $65/month (Zilliz)"
+    scores:
+      ease_of_setup: 5
+      query_speed: 9
+      scalability: 10
+      cost_at_scale: 7
+      self_host_option: 10
+      community: 7
+    features:
+      - billion-scale vector search
+      - GPU acceleration
+      - multiple index types
+      - attribute filtering
+      - time travel queries
+    best_for:
+      - massive scale deployments
+      - GPU-accelerated search
+      - enterprise with dedicated infrastructure
+      - teams needing maximum throughput
+    limitations:
+      - complex to deploy and manage
+      - heavy resource requirements
+      - overkill for small projects
+    docs: https://milvus.io/docs
+
+  - id: faiss
+    name: FAISS
+    type: library
+    license: MIT
+    pricing:
+      free_tier: "unlimited (library)"
+    scores:
+      ease_of_setup: 5
+      query_speed: 10
+      scalability: 4
+      cost_at_scale: 10
+      self_host_option: 10
+      community: 8
+    features:
+      - facebook/meta research library
+      - fastest raw search speed
+      - GPU support
+      - multiple index types
+      - no server needed
+    best_for:
+      - research and experimentation
+      - maximum search speed
+      - in-memory applications
+      - offline/batch processing
+    limitations:
+      - no built-in persistence (memory only)
+      - no API server (library only)
+      - no filtering/metadata
+      - requires custom infrastructure
+    docs: https://github.com/facebookresearch/faiss

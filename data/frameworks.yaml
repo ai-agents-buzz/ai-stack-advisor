@@ -1,0 +1,283 @@
+# =============================================================================
+# Agent Frameworks
+# Last verified: 2026-03-10
+# =============================================================================
+
+frameworks:
+  - id: langchain
+    name: LangChain
+    language: [python, javascript]
+    license: MIT
+    pricing: free
+    github_stars: 98000
+    scores:
+      learning_curve: 5        # 1=steep, 10=easy
+      documentation: 8
+      community_size: 10
+      production_ready: 7
+      multi_agent: 6
+      flexibility: 9
+    features:
+      - massive integration ecosystem
+      - chains and agents abstractions
+      - built-in memory management
+      - document loaders for 100+ formats
+      - LangSmith observability integration
+    best_for:
+      - RAG applications
+      - general-purpose agents
+      - prototyping
+      - teams wanting largest ecosystem
+    limitations:
+      - abstraction complexity can be overwhelming
+      - frequent breaking changes
+      - over-engineered for simple tasks
+    compatibility:
+      models: [all]
+      vector_dbs: [all]
+      hosting: [all]
+    docs: https://python.langchain.com
+    directory_url: https://aiagentsbuzz.com/agents/langchain/
+
+  - id: llamaindex
+    name: LlamaIndex
+    language: [python, javascript]
+    license: MIT
+    pricing: free
+    github_stars: 37000
+    scores:
+      learning_curve: 6
+      documentation: 8
+      community_size: 8
+      production_ready: 8
+      multi_agent: 7
+      flexibility: 8
+    features:
+      - purpose-built for RAG
+      - data connectors for 160+ sources
+      - advanced indexing strategies
+      - query engines and routers
+      - LlamaCloud managed service
+    best_for:
+      - RAG-heavy applications
+      - knowledge bases
+      - document Q&A
+      - enterprise data pipelines
+    limitations:
+      - less flexible for non-RAG use cases
+      - steeper learning curve for advanced features
+    compatibility:
+      models: [all]
+      vector_dbs: [all]
+      hosting: [all]
+    docs: https://docs.llamaindex.ai
+    directory_url: https://aiagentsbuzz.com/agents/llamaindex/
+
+  - id: crewai
+    name: CrewAI
+    language: [python]
+    license: MIT
+    pricing: free
+    github_stars: 25000
+    scores:
+      learning_curve: 8
+      documentation: 7
+      community_size: 7
+      production_ready: 6
+      multi_agent: 10
+      flexibility: 7
+    features:
+      - role-based agent design
+      - multi-agent collaboration
+      - task delegation and planning
+      - built-in tool integration
+      - process types (sequential, hierarchical)
+    best_for:
+      - multi-agent workflows
+      - task automation teams
+      - content pipelines
+      - research automation
+    limitations:
+      - python only
+      - newer, less battle-tested
+      - limited enterprise features
+    compatibility:
+      models: [all]
+      vector_dbs: [all]
+      hosting: [all]
+    docs: https://docs.crewai.com
+    directory_url: https://aiagentsbuzz.com/agents/crewai/
+
+  - id: autogen
+    name: AutoGen
+    language: [python, dotnet]
+    license: MIT
+    pricing: free
+    github_stars: 35000
+    scores:
+      learning_curve: 6
+      documentation: 7
+      community_size: 8
+      production_ready: 7
+      multi_agent: 9
+      flexibility: 8
+    features:
+      - conversational agent patterns
+      - human-in-the-loop workflows
+      - code execution sandboxing
+      - group chat orchestration
+      - microsoft ecosystem integration
+    best_for:
+      - multi-agent conversations
+      - code generation workflows
+      - human-AI collaboration
+      - microsoft/azure shops
+    limitations:
+      - complex setup for simple tasks
+      - microsoft-centric ecosystem
+    compatibility:
+      models: [all]
+      vector_dbs: [all]
+      hosting: [all]
+    docs: https://microsoft.github.io/autogen
+    directory_url: null
+
+  - id: semantic-kernel
+    name: Semantic Kernel
+    language: [python, csharp, java]
+    license: MIT
+    pricing: free
+    github_stars: 22000
+    scores:
+      learning_curve: 6
+      documentation: 8
+      community_size: 7
+      production_ready: 9
+      multi_agent: 6
+      flexibility: 7
+    features:
+      - enterprise-grade architecture
+      - plugin system for extensibility
+      - planner for multi-step tasks
+      - native azure integration
+      - strong typing and patterns
+    best_for:
+      - enterprise applications
+      - .NET / Java teams
+      - azure-based deployments
+      - structured agent workflows
+    limitations:
+      - microsoft-centric
+      - less community content
+      - heavier setup
+    compatibility:
+      models: [all]
+      vector_dbs: [all]
+      hosting: [azure, aws, gcp, self-hosted]
+    docs: https://learn.microsoft.com/semantic-kernel
+    directory_url: null
+
+  - id: haystack
+    name: Haystack
+    language: [python]
+    license: Apache-2.0
+    pricing: free
+    github_stars: 18000
+    scores:
+      learning_curve: 7
+      documentation: 8
+      community_size: 6
+      production_ready: 8
+      multi_agent: 5
+      flexibility: 8
+    features:
+      - pipeline-based architecture
+      - strong search/retrieval focus
+      - evaluation framework built-in
+      - clean component API
+      - deepset cloud managed option
+    best_for:
+      - search applications
+      - question answering systems
+      - document processing pipelines
+      - teams wanting clean architecture
+    limitations:
+      - smaller community than LangChain
+      - less multi-agent support
+      - python only
+    compatibility:
+      models: [all]
+      vector_dbs: [all]
+      hosting: [all]
+    docs: https://docs.haystack.deepset.ai
+    directory_url: null
+
+  - id: dify
+    name: Dify
+    language: [python, javascript]
+    license: Apache-2.0
+    pricing: free_self_hosted
+    github_stars: 55000
+    scores:
+      learning_curve: 9
+      documentation: 7
+      community_size: 8
+      production_ready: 7
+      multi_agent: 7
+      flexibility: 6
+    features:
+      - visual drag-and-drop workflow builder
+      - no-code agent creation
+      - built-in RAG pipeline
+      - model switching without code changes
+      - backend-as-a-service deployment
+    best_for:
+      - non-technical teams
+      - rapid prototyping
+      - visual workflow design
+      - teams wanting low-code AI
+    limitations:
+      - less flexible than code-first frameworks
+      - self-hosting requires infrastructure
+      - limited customization depth
+    compatibility:
+      models: [all]
+      vector_dbs: [chroma, qdrant, weaviate, pinecone, pgvector]
+      hosting: [self-hosted, dify-cloud]
+    docs: https://docs.dify.ai
+    directory_url: https://aiagentsbuzz.com/agents/dify/
+
+  - id: n8n
+    name: n8n
+    language: [javascript]
+    license: "Fair-code (source available)"
+    pricing: free_self_hosted
+    github_stars: 50000
+    scores:
+      learning_curve: 9
+      documentation: 8
+      community_size: 8
+      production_ready: 8
+      multi_agent: 5
+      flexibility: 7
+    features:
+      - visual workflow builder
+      - 500+ app integrations
+      - self-hostable
+      - mix visual and code nodes
+      - built-in AI agent nodes
+    best_for:
+      - workflow automation with AI
+      - connecting AI to business tools
+      - teams with mixed technical skills
+      - self-hosted requirements
+    limitations:
+      - not purpose-built for AI agents
+      - limited agent reasoning patterns
+      - fair-code license restrictions
+    compatibility:
+      models: [all]
+      vector_dbs: [pinecone, qdrant, chroma]
+      hosting: [self-hosted, n8n-cloud]
+    docs: https://docs.n8n.io
+    directory_url: https://aiagentsbuzz.com/agents/n8n/

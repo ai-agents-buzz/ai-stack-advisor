@@ -1,0 +1,340 @@
+# =============================================================================
+# LLM / Foundation Models
+# Last verified: 2026-03-10
+# To update: edit pricing/specs and submit a PR
+# =============================================================================
+
+models:
+  - id: gpt-4o
+    name: GPT-4o
+    provider: OpenAI
+    type: closed
+    pricing:
+      input_per_1m_tokens: 2.50
+      output_per_1m_tokens: 10.00
+      currency: USD
+    specs:
+      context_window: 128000
+      max_output_tokens: 16384
+      knowledge_cutoff: "2024-10"
+      supports_vision: true
+      supports_function_calling: true
+      supports_streaming: true
+    scores:
+      reasoning: 9
+      speed: 8
+      cost_efficiency: 6
+      code_quality: 9
+      multilingual: 8
+      ease_of_use: 9
+    best_for:
+      - complex reasoning
+      - code generation
+      - multimodal tasks
+      - production applications
+    limitations:
+      - higher cost at scale
+      - closed source
+    api_docs: https://platform.openai.com/docs
+    directory_url: https://aiagentsbuzz.com/agents/chatgpt/
+
+  - id: gpt-4o-mini
+    name: GPT-4o Mini
+    provider: OpenAI
+    type: closed
+    pricing:
+      input_per_1m_tokens: 0.15
+      output_per_1m_tokens: 0.60
+      currency: USD
+    specs:
+      context_window: 128000
+      max_output_tokens: 16384
+      knowledge_cutoff: "2024-10"
+      supports_vision: true
+      supports_function_calling: true
+      supports_streaming: true
+    scores:
+      reasoning: 7
+      speed: 9
+      cost_efficiency: 9
+      code_quality: 7
+      multilingual: 7
+      ease_of_use: 9
+    best_for:
+      - high-volume chatbots
+      - simple classification
+      - budget-conscious projects
+      - prototyping
+    limitations:
+      - weaker on complex reasoning
+      - less nuanced outputs
+    api_docs: https://platform.openai.com/docs
+    directory_url: https://aiagentsbuzz.com/agents/chatgpt/
+
+  - id: claude-sonnet
+    name: Claude 4 Sonnet
+    provider: Anthropic
+    type: closed
+    pricing:
+      input_per_1m_tokens: 3.00
+      output_per_1m_tokens: 15.00
+      currency: USD
+    specs:
+      context_window: 200000
+      max_output_tokens: 64000
+      knowledge_cutoff: "2025-04"
+      supports_vision: true
+      supports_function_calling: true
+      supports_streaming: true
+    scores:
+      reasoning: 9
+      speed: 8
+      cost_efficiency: 6
+      code_quality: 10
+      multilingual: 8
+      ease_of_use: 9
+    best_for:
+      - code generation and review
+      - long document analysis
+      - nuanced writing
+      - agentic workflows
+    limitations:
+      - higher cost at scale
+      - closed source
+    api_docs: https://docs.anthropic.com
+    directory_url: https://aiagentsbuzz.com/agents/claude-ai/
+
+  - id: claude-haiku
+    name: Claude 4.5 Haiku
+    provider: Anthropic
+    type: closed
+    pricing:
+      input_per_1m_tokens: 0.80
+      output_per_1m_tokens: 4.00
+      currency: USD
+    specs:
+      context_window: 200000
+      max_output_tokens: 8192
+      knowledge_cutoff: "2025-04"
+      supports_vision: true
+      supports_function_calling: true
+      supports_streaming: true
+    scores:
+      reasoning: 7
+      speed: 9
+      cost_efficiency: 8
+      code_quality: 8
+      multilingual: 7
+      ease_of_use: 9
+    best_for:
+      - fast classification
+      - high-volume processing
+      - chatbots
+      - content moderation
+    limitations:
+      - less depth on complex reasoning
+      - smaller output window
+    api_docs: https://docs.anthropic.com
+    directory_url: https://aiagentsbuzz.com/agents/claude-ai/
+
+  - id: gemini-pro
+    name: Gemini 2.5 Pro
+    provider: Google
+    type: closed
+    pricing:
+      input_per_1m_tokens: 1.25
+      output_per_1m_tokens: 10.00
+      currency: USD
+    specs:
+      context_window: 1000000
+      max_output_tokens: 65536
+      knowledge_cutoff: "2025-03"
+      supports_vision: true
+      supports_function_calling: true
+      supports_streaming: true
+    scores:
+      reasoning: 9
+      speed: 7
+      cost_efficiency: 7
+      code_quality: 8
+      multilingual: 9
+      ease_of_use: 8
+    best_for:
+      - massive context tasks
+      - multilingual applications
+      - multimodal analysis
+      - long document processing
+    limitations:
+      - google ecosystem preferred
+      - occasional availability issues
+    api_docs: https://ai.google.dev/docs
+    directory_url: https://aiagentsbuzz.com/agents/gemini/
+
+  - id: gemini-flash
+    name: Gemini 2.0 Flash
+    provider: Google
+    type: closed
+    pricing:
+      input_per_1m_tokens: 0.10
+      output_per_1m_tokens: 0.40
+      currency: USD
+    specs:
+      context_window: 1000000
+      max_output_tokens: 8192
+      knowledge_cutoff: "2025-03"
+      supports_vision: true
+      supports_function_calling: true
+      supports_streaming: true
+    scores:
+      reasoning: 6
+      speed: 10
+      cost_efficiency: 10
+      code_quality: 6
+      multilingual: 8
+      ease_of_use: 8
+    best_for:
+      - ultra-high volume
+      - real-time classification
+      - budget projects
+      - prototyping
+    limitations:
+      - weakest reasoning in lineup
+      - less reliable for complex tasks
+    api_docs: https://ai.google.dev/docs
+    directory_url: https://aiagentsbuzz.com/agents/gemini/
+
+  - id: llama-3-70b
+    name: Llama 3.3 70B
+    provider: Meta
+    type: open
+    pricing:
+      input_per_1m_tokens: 0.60
+      output_per_1m_tokens: 0.60
+      currency: USD
+    specs:
+      context_window: 128000
+      max_output_tokens: 8192
+      knowledge_cutoff: "2024-12"
+      supports_vision: false
+      supports_function_calling: true
+      supports_streaming: true
+    scores:
+      reasoning: 8
+      speed: 7
+      cost_efficiency: 8
+      code_quality: 7
+      multilingual: 7
+      ease_of_use: 6
+    best_for:
+      - self-hosted deployments
+      - data privacy requirements
+      - fine-tuning
+      - on-premise solutions
+    limitations:
+      - requires hosting infrastructure
+      - no native vision
+      - more setup complexity
+    api_docs: https://llama.meta.com
+    directory_url: null
+    note: "Pricing shown is via hosted providers (Together AI, Fireworks). Self-hosted cost depends on GPU."
+
+  - id: mistral-large
+    name: Mistral Large
+    provider: Mistral
+    type: open
+    pricing:
+      input_per_1m_tokens: 2.00
+      output_per_1m_tokens: 6.00
+      currency: USD
+    specs:
+      context_window: 128000
+      max_output_tokens: 8192
+      knowledge_cutoff: "2024-11"
+      supports_vision: true
+      supports_function_calling: true
+      supports_streaming: true
+    scores:
+      reasoning: 8
+      speed: 8
+      cost_efficiency: 7
+      code_quality: 8
+      multilingual: 9
+      ease_of_use: 7
+    best_for:
+      - european data compliance
+      - multilingual tasks
+      - function calling
+      - cost-effective reasoning
+    limitations:
+      - smaller community than OpenAI/Anthropic
+      - less tooling ecosystem
+    api_docs: https://docs.mistral.ai
+    directory_url: null
+
+  - id: deepseek-v3
+    name: DeepSeek V3
+    provider: DeepSeek
+    type: open
+    pricing:
+      input_per_1m_tokens: 0.27
+      output_per_1m_tokens: 1.10
+      currency: USD
+    specs:
+      context_window: 128000
+      max_output_tokens: 8192
+      knowledge_cutoff: "2024-12"
+      supports_vision: false
+      supports_function_calling: true
+      supports_streaming: true
+    scores:
+      reasoning: 8
+      speed: 8
+      cost_efficiency: 9
+      code_quality: 8
+      multilingual: 6
+      ease_of_use: 5
+    best_for:
+      - budget-friendly reasoning
+      - code generation
+      - math and logic tasks
+      - cost-sensitive production
+    limitations:
+      - china-based (data sovereignty concerns)
+      - smaller ecosystem
+      - no vision support
+    api_docs: https://platform.deepseek.com/docs
+    directory_url: null
+
+  - id: command-r-plus
+    name: Command R+
+    provider: Cohere
+    type: closed
+    pricing:
+      input_per_1m_tokens: 2.50
+      output_per_1m_tokens: 10.00
+      currency: USD
+    specs:
+      context_window: 128000
+      max_output_tokens: 4096
+      knowledge_cutoff: "2024-08"
+      supports_vision: false
+      supports_function_calling: true
+      supports_streaming: true
+    scores:
+      reasoning: 7
+      speed: 7
+      cost_efficiency: 6
+      code_quality: 6
+      multilingual: 9
+      ease_of_use: 7
+    best_for:
+      - RAG pipelines
+      - enterprise search
+      - multilingual retrieval
+      - grounded generation
+    limitations:
+      - weaker at code
+      - smaller community
+      - no vision
+    api_docs: https://docs.cohere.com
+    directory_url: null

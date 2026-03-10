@@ -1,0 +1,45 @@
+{
+  "name": "ai-stack-advisor",
+  "version": "1.0.0",
+  "description": "Find the perfect tech stack for your AI agent — LLM, framework, vector DB, and hosting recommendations based on your use case, budget, and scale.",
+  "main": "src/recommender.js",
+  "bin": {
+    "ai-stack-advisor": "cli/index.js"
+  },
+  "scripts": {
+    "start": "node cli/index.js --interactive",
+    "recommend": "node cli/index.js",
+    "test": "node tests/recommender.test.js",
+    "validate-data": "node scripts/validate-data.js"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "ai-agents",
+    "tech-stack",
+    "gpt",
+    "claude",
+    "langchain",
+    "vector-database",
+    "rag",
+    "developer-tools",
+    "recommendation",
+    "comparison"
+  ],
+  "author": "AI Agents Buzz (https://aiagentsbuzz.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aiagentsbuzz/ai-stack-advisor"
+  },
+  "homepage": "https://aiagentsbuzz.com/tools/stack-advisor",
+  "bugs": {
+    "url": "https://github.com/aiagentsbuzz/ai-stack-advisor/issues"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
