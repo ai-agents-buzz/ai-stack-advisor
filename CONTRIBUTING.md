@@ -45,7 +45,7 @@ Use case profiles live in `src/recommender.js` under `USE_CASE_PROFILES`. To add
 ### Setup
 
 ```bash
-git clone https://github.com/aiagentsbuzz/ai-stack-advisor.git
+git clone https://github.com/ai-agents-buzz/ai-stack-advisor.git
 cd ai-stack-advisor
 npm install
 npm start  # runs interactive CLI

@@ -100,7 +100,7 @@ function printResults(results) {
   });
   
   console.log(`\n${DIM}Explore more at https://aiagentsbuzz.com/tools/stack-advisor${RESET}`);
-  console.log(`${DIM}Data last verified: 2026-03-10 | Submit updates: github.com/aiagentsbuzz/ai-stack-advisor${RESET}\n`);
+  console.log(`${DIM}Data last verified: 2026-03-10 | Submit updates: github.com/ai-agents-buzz/ai-stack-advisor${RESET}\n`);
 }
 
 

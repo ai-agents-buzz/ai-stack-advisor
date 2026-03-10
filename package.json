@@ -30,11 +30,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/aiagentsbuzz/ai-stack-advisor"
+    "url": "https://github.com/ai-agents-buzz/ai-stack-advisor"
   },
   "homepage": "https://aiagentsbuzz.com/tools/stack-advisor",
   "bugs": {
-    "url": "https://github.com/aiagentsbuzz/ai-stack-advisor/issues"
+    "url": "https://github.com/ai-agents-buzz/ai-stack-advisor/issues"
   },
   "dependencies": {
     "js-yaml": "^4.1.0"
